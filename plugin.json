@@ -1,0 +1,9 @@
+{
+  "name": "SteamAdder",
+  "author": "Aiden",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "overlayUI": false
+  }
+}

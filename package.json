@@ -1,0 +1,20 @@
+{
+  "name": "steamadder",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Add non-Steam shortcuts in Game Mode",
+  "scripts": {
+    "build": "rollup -c",
+    "watch": "rollup -c -w"
+  },
+  "devDependencies": {
+    "@decky/rollup": "^1.0.0",
+    "@types/react": "^17.0.80",
+    "typescript": "^5.2.2"
+  },
+  "peerDependencies": {
+    "@decky/api": "*",
+    "@decky/ui": "*",
+    "react": "*"
+  }
+}
